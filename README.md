@@ -1,76 +1,43 @@
-# Logistic-Regression
-# 🚢 Titanic Survival Prediction using Logistic Regression
+# Logistic Regression: Breast Cancer Classification
 
-## 📌 Project Overview
-This project uses Machine Learning to predict whether a passenger survived the Titanic disaster using Logistic Regression.
+This project uses scikit-learn's built-in Breast Cancer Wisconsin Diagnostic dataset to classify tumors as malignant or benign with logistic regression.
 
-The model learns patterns from passenger information and uses them to classify survival outcomes.
+## Project structure
 
-## 🎯 Objective
-To build a Logistic Regression classification model that predicts passenger survival based on available passenger features.
-
-## 📂 Dataset
-The project uses the Titanic dataset, which contains passenger information such as:
-- Passenger Class (Pclass)
-- Sex
-- Age
-- Number of Siblings/Spouses (SibSp)
-- Number of Parents/Children (Parch)
-- Fare
-- Embarkation Port (Embarked)
-
-Target variable: Survived
-- 0 = Did not survive
-- 1 = Survived
-
-## 🛠️ Technologies Used
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-
-## ⚙️ Project Workflow
-1. Data Loading
-2. Data Cleaning and Preprocessing
-3. Exploratory Data Analysis (EDA)
-4. Handling Missing Values
-5. Encoding Categorical Variables
-6. Splitting Data into Training and Testing Sets
-7. Building the Logistic Regression Model
-8. Making Predictions
-9. Model Evaluation
-
-## 📊 Model Evaluation
-The model can be evaluated using:
-- Accuracy Score
-- Confusion Matrix
-- Precision
-- Recall
-- F1-Score
-
-## 📁 Project Structure
 ```text
-Titanic-Survival-Prediction/
-│
-├── Titanic_Logistic_Regression.ipynb
+.
+├── notebooks/
+│   └── logistic_regression.ipynb
+├── .gitignore
 ├── README.md
-├── requirements.txt
-└── images/
+└── requirements.txt
 ```
 
-## ▶️ How to Run the Project
-1. Clone or download this repository.
-2. Install the required Python libraries.
-3. Open the Jupyter Notebook.
-4. Run all cells sequentially.
+The dataset is loaded directly from scikit-learn, so no external data files are needed.
 
-## 💡 Key Learning Outcomes
-- Understanding Logistic Regression
-- Data preprocessing and cleaning
-- Exploratory Data Analysis
-- Binary classification
-- Model evaluation using classification metrics
+## Run the notebook
 
+Python 3.9 or newer is recommended.
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment, then install the dependencies and launch Jupyter:
+
+```bash
+python -m pip install -r requirements.txt
+jupyter notebook notebooks/logistic_regression.ipynb
+```
+
+On Windows, activate the environment with `.venv\Scripts\activate`. On macOS or Linux, use `source .venv/bin/activate`.
+
+Run the notebook cells from top to bottom. The notebook splits the data into stratified training and test sets, scales the features in a pipeline, trains logistic regression, and reports classification metrics and plots.
+
+## Dataset and target
+
+The dataset contains 569 samples and 30 numeric features computed from breast-cancer cell nuclei. The target is encoded as `0` for malignant and `1` for benign.
+
+## Dependencies
+
+See [`requirements.txt`](requirements.txt) for the Python packages used by the notebook.
